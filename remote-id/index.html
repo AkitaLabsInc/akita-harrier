@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drone Remote ID and Passive RF Detection | Akita Harrier</title>
+  <meta name="description" content="Learn how Akita Harrier reads supported drone Remote ID broadcasts and distinguishes aircraft-reported positions from nearby RF observations.">
+  <meta name="keywords" content="drone Remote ID, broadcast Remote ID, Bluetooth LE Remote ID, Wi-Fi Remote ID, passive RF detection, cooperative aircraft position">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f7f7ef">
+  <meta name="author" content="Akita Labs Inc.">
+  <link rel="canonical" href="https://akitalabsinc.github.io/akita-harrier/remote-id/">
+  <link rel="icon" type="image/png" href="../assets/harrier-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Akita Harrier">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="Drone Remote ID and Passive RF Detection">
+  <meta property="og:description" content="Learn how Harrier reads Remote ID broadcasts and what those observations can tell you.">
+  <meta property="og:url" content="https://akitalabsinc.github.io/akita-harrier/remote-id/">
+  <meta property="og:image" content="https://akitalabsinc.github.io/akita-harrier/assets/harrier-niagara-detections-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Akita Harrier passive RF drone detection with three illustrated drone detections over a photo of Horseshoe Falls">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "@id": "https://akitalabsinc.github.io/akita-harrier/remote-id/#article",
+      "url": "https://akitalabsinc.github.io/akita-harrier/remote-id/",
+      "headline": "Drone Remote ID and passive RF detection",
+      "description": "Learn how Akita Harrier reads supported drone Remote ID broadcasts and distinguishes aircraft-reported positions from nearby RF observations.",
+      "image": "https://akitalabsinc.github.io/akita-harrier/assets/harrier-niagara-detections-social.jpg",
+      "inLanguage": "en-CA",
+      "about": { "@id": "https://akitalabsinc.github.io/akita-harrier/#harrier" },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://akitalabs.ca/#organization",
+        "name": "Akita Labs Inc.",
+        "url": "https://akitalabs.ca/"
+      },
+      "publisher": { "@id": "https://akitalabs.ca/#organization" },
+      "mainEntityOfPage": "https://akitalabsinc.github.io/akita-harrier/remote-id/"
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../">
+        <img src="../assets/harrier-icon.png" width="38" height="38" alt="">
+        <span>Akita Harrier</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../#capabilities">Capabilities</a>
+        <a href="../#console">Console</a>
+        <a href="./" aria-current="page">Remote ID</a>
+        <a class="header-cta" href="../evaluation/">Evaluation <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="subpage-hero">
+        <div class="wrap subpage-intro">
+          <h1>Drone Remote ID and passive RF detection<span class="accent">.</span></h1>
+          <p class="hero-lead">Learn what a drone broadcasts through Remote ID, how Akita Harrier reads it, and how to interpret a contact when position data is unavailable.</p>
+        </div>
+      </header>
+
+      <div class="wrap detail-layout">
+        <nav class="page-nav" aria-label="On this page">
+          <a href="#broadcasts">What Remote ID broadcasts</a>
+          <a href="#decoding">What Harrier decodes</a>
+          <a href="#positions">What a position means</a>
+          <a href="#rf-evidence">Observations without Remote ID</a>
+        </nav>
+        <div class="article-body">
+          <section id="broadcasts">
+            <h2>What does Remote ID broadcast?</h2>
+            <p>Drone Remote ID is a way for an aircraft or its broadcast module to send identification and location information over radio. A receiver within range can read the broadcast when it supports the transport and message format. The fields available depend on the equipment and the messages the receiver picks up.</p>
+            <p>Read the <a href="https://www.faa.gov/uas/getting_started/remote_id">FAA introduction to broadcast Remote ID</a> for more background.</p>
+          </section>
+          <section id="decoding">
+            <h2>Which broadcasts can Harrier read?</h2>
+            <p>Harrier decodes supported Remote ID messages over Bluetooth Low Energy (BLE), Wi-Fi Beacon and Wi-Fi Neighbor Awareness Networking (NAN). It can show decoded identifiers and aircraft state when present. The console records the source and age of a validated position and removes the position marker when it expires.</p>
+          </section>
+          <section id="positions">
+            <h2>How should I interpret an aircraft position?</h2>
+            <p>When Harrier displays an aircraft position, the coordinate comes from a fresh, validated Remote ID location broadcast. The sensor’s own position provides separate context. A signal-strength reading can describe a received signal and its history, while the aircraft map marker requires location data broadcast by the aircraft or its module.</p>
+          </section>
+          <section id="rf-evidence">
+            <h2>Can Harrier observe activity without Remote ID?</h2>
+            <p>Yes. Harrier can use other observed Wi-Fi and Bluetooth signals as supporting evidence. These contacts are reported relative to the sensor and may include channel, signal strength, confidence and recent history. Optional sub-GHz observations describe radio activity. Detection depends on the signals present and what the receiver can observe. A console with no fresh observations leaves airspace status unknown.</p>
+            <a class="text-link" href="../#console">See the operator console <span aria-hidden="true">↗</span></a>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <img class="footer-logo" src="../assets/akita-harrier-logo.webp" width="143" height="115" loading="lazy" alt="Akita Harrier">
+      <address>
+        <strong>Akita Labs Inc.</strong>
+        <span>4551 Zimmerman Ave</span>
+        <span>Niagara Falls, Ontario, Canada</span>
+      </address>
+      <div class="footer-links">
+        <a href="https://akitalabs.ca/">akitalabs.ca</a>
+        <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

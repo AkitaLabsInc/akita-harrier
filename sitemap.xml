@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://akitalabsinc.github.io/akita-harrier/</loc>
+    <image:image><image:loc>https://akitalabsinc.github.io/akita-harrier/assets/niagara-horseshoe-falls.webp</image:loc></image:image>
+    <image:image><image:loc>https://akitalabsinc.github.io/akita-harrier/assets/console-tracks.webp</image:loc></image:image>
+    <image:image><image:loc>https://akitalabsinc.github.io/akita-harrier/assets/console-spectrum.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://akitalabsinc.github.io/akita-harrier/remote-id/</loc>
+  </url>
+  <url>
+    <loc>https://akitalabsinc.github.io/akita-harrier/evaluation/</loc>
+  </url>
+</urlset>

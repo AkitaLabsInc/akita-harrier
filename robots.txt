@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akitalabsinc.github.io/akita-harrier/sitemap.xml

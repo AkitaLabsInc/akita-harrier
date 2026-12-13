@@ -1,0 +1,20 @@
+# Akita Harrier
+
+> Akita Harrier is a passive RF drone detection and situational awareness platform from Akita Labs Inc. It processes observations locally without a mandatory cloud service.
+
+Harrier combines supported Wi-Fi and Bluetooth LE observations into contact evidence. It decodes supported Bluetooth LE, Wi-Fi Beacon and Wi-Fi NAN Remote ID broadcasts. An aircraft position comes from a validated, fresh broadcast. Other observations are reported relative to the sensor. The platform focuses on observation and operator awareness.
+
+The 90-day evaluation includes a software licence for one detector and remote setup support. Akita Labs Inc. can supply a preconfigured evaluation kit and USB cable.
+
+## Product information
+
+- [Akita Harrier overview](https://akitalabsinc.github.io/akita-harrier/): Passive RF detection, evidence fusion and local processing.
+- [Operator console](https://akitalabsinc.github.io/akita-harrier/#console): Screenshots of the Harrier interface with sample observations.
+- [Drone Remote ID guide](https://akitalabsinc.github.io/akita-harrier/remote-id/): Supported broadcasts and how to interpret aircraft-reported positions.
+- [90-day evaluation](https://akitalabsinc.github.io/akita-harrier/evaluation/): Hardware, setup support and evaluation questions.
+
+## Publisher
+
+- [Akita Labs Inc.](https://akitalabs.ca/)
+- [info@akitalabs.ca](mailto:info@akitalabs.ca)
+- 4551 Zimmerman Ave, Niagara Falls, Ontario, Canada
